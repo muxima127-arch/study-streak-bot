@@ -1,0 +1,31 @@
+{
+  "name": "study-streak-bot",
+  "version": "0.1.0",
+  "description": "Discord bot for focus sessions, daily study streaks and a small daily plan, with SQLite persistence.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node --disable-warning=ExperimentalWarning --import tsx --test \"test/**/*.test.ts\"",
+    "simulate": "node --disable-warning=ExperimentalWarning --import tsx src/simulate.ts",
+    "register": "node --disable-warning=ExperimentalWarning --import tsx src/discord/register.ts",
+    "start": "node --disable-warning=ExperimentalWarning --import tsx src/discord/main.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
