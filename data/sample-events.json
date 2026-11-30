@@ -1,0 +1,189 @@
+{
+  "timezone": "Europe/Lisbon",
+  "dailyGoalMinutes": 25,
+  "events": [
+    {
+      "at": "2026-03-02T08:00:00Z",
+      "user": "alice",
+      "command": "plan",
+      "sub": "add",
+      "options": {
+        "text": "Read chapter 4 of the networks book"
+      }
+    },
+    {
+      "at": "2026-03-02T08:00:30Z",
+      "user": "alice",
+      "command": "plan",
+      "sub": "add",
+      "options": {
+        "text": "Do 10 flashcards"
+      }
+    },
+    {
+      "at": "2026-03-02T08:01:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "start",
+      "options": {
+        "minutes": 30
+      }
+    },
+    {
+      "at": "2026-03-02T08:10:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "status"
+    },
+    {
+      "at": "2026-03-02T08:31:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "stop"
+    },
+    {
+      "at": "2026-03-02T08:32:00Z",
+      "user": "alice",
+      "command": "plan",
+      "sub": "done",
+      "options": {
+        "number": 1
+      }
+    },
+    {
+      "at": "2026-03-02T08:33:00Z",
+      "user": "alice",
+      "command": "streak",
+      "sub": "show"
+    },
+    {
+      "at": "2026-03-03T19:00:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "start",
+      "options": {
+        "minutes": 25
+      }
+    },
+    {
+      "at": "2026-03-03T19:26:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "stop"
+    },
+    {
+      "at": "2026-03-03T19:27:00Z",
+      "user": "alice",
+      "command": "streak",
+      "sub": "show"
+    },
+    {
+      "at": "2026-03-04T21:00:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "start",
+      "options": {
+        "minutes": 10
+      }
+    },
+    {
+      "at": "2026-03-04T21:11:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "stop"
+    },
+    {
+      "at": "2026-03-04T21:12:00Z",
+      "user": "alice",
+      "command": "streak",
+      "sub": "show"
+    },
+    {
+      "at": "2026-03-04T22:00:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "start",
+      "options": {
+        "minutes": 20
+      }
+    },
+    {
+      "at": "2026-03-04T22:20:00Z",
+      "user": "alice",
+      "command": "focus",
+      "sub": "stop"
+    },
+    {
+      "at": "2026-03-04T22:21:00Z",
+      "user": "alice",
+      "command": "streak",
+      "sub": "show"
+    },
+    {
+      "at": "2026-03-06T10:00:00Z",
+      "user": "alice",
+      "command": "streak",
+      "sub": "show"
+    },
+    {
+      "at": "2026-03-04T23:50:00Z",
+      "user": "bob",
+      "command": "focus",
+      "sub": "start",
+      "options": {
+        "minutes": 30
+      }
+    },
+    {
+      "at": "2026-03-04T23:55:00Z",
+      "user": "bob",
+      "command": "focus",
+      "sub": "start",
+      "options": {
+        "minutes": 10
+      }
+    },
+    {
+      "at": "2026-03-05T00:20:00Z",
+      "user": "bob",
+      "command": "focus",
+      "sub": "stop"
+    },
+    {
+      "at": "2026-03-05T00:21:00Z",
+      "user": "bob",
+      "command": "streak",
+      "sub": "show"
+    },
+    {
+      "at": "2026-03-05T00:22:00Z",
+      "user": "bob",
+      "command": "plan",
+      "sub": "add",
+      "options": {
+        "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    },
+    {
+      "at": "2026-03-05T00:23:00Z",
+      "user": "bob",
+      "command": "streak",
+      "sub": "delete"
+    },
+    {
+      "at": "2026-03-05T00:24:00Z",
+      "user": "bob",
+      "command": "streak",
+      "sub": "delete",
+      "options": {
+        "confirm": true
+      }
+    },
+    {
+      "at": "2026-03-05T00:25:00Z",
+      "user": "bob",
+      "command": "streak",
+      "sub": "show"
+    }
+  ]
+}
